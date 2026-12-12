@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Hills Property Group | Cincinnati home renovation</title>
+<meta name="description" content="Seven Hills Property Group renovates older homes across Cincinnati and Northern Kentucky, down to the studs, permitted and finished to last. We work with agents on both sides of the deal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#1C1F22;--mute:#5E656B;--stone:#EEF0EE;--blue:#1F3A4C;--sky:#DCE8EF;--line:#D7DAD8;--brick:#2F5A3E;--f:"Geist",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+h2{font-size:clamp(2rem,4.2vw,3.25rem);margin-bottom:20px}
+h3{font-size:1.2rem;letter-spacing:-.015em;line-height:1.25;margin-bottom:6px}
+p{max-width:60ch}
+.lead{font-size:1.2rem;color:var(--mute);max-width:52ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font:500 1rem var(--f);text-decoration:none;border-radius:999px;border:1px solid var(--ink);cursor:pointer;background:none;color:var(--ink)}
+.btn.solid{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+section{padding:clamp(72px,10vw,128px) 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.s{border-color:var(--line)}
+.nav .w{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.02em}
+.logo svg{width:30px;height:18px}
+.nav nav{display:flex;gap:28px;align-items:center;font-size:.95rem}
+.nav nav a{text-decoration:none;color:var(--mute)}
+.nav nav a:hover{color:var(--ink)}
+.nav nav .btn{min-height:40px;padding:0 18px;color:var(--ink)}
+.nav nav .btn:hover{color:#fff}
+@media(max-width:760px){.nav nav a:not(.btn){display:none}}
+</style>
+<header class="nav" id="nav">
+  <div class="w">
+    <a class="logo" href="#top" aria-label="Seven Hills Property Group, home">
+      <svg viewBox="0 0 30 18" aria-hidden="true"><path d="M1 17 5 9l3 4 4-8 4 7 3-4 4 6 3-5 3 8" fill="none" stroke="#2F5A3E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      Seven Hills Property Group
+    </a>
+    <nav aria-label="Main">
+      <a href="#standard">Our standard</a>
+      <a href="#work">Projects</a>
+      <a href="#agents">For agents</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--sky);padding:clamp(48px,7vw,96px) 0 clamp(64px,8vw,112px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.4rem,5vw,4.1rem);margin-bottom:24px}
+.hero .lead{margin-bottom:36px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.ba{position:relative;aspect-ratio:10/8;background:var(--stone);border-radius:6px;overflow:hidden;user-select:none;touch-action:pan-y}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--ink);transform:translateX(-1px);pointer-events:none}
+.ba .bar::after{content:"";position:absolute;top:50%;left:50%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M16 14l-6 6 6 6M24 14l6 6-6 6' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E")}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tag{position:absolute;bottom:14px;font-size:.85rem;font-weight:500;padding:4px 10px;border-radius:999px;background:#fff}
+.ba .tag.l{left:14px;color:var(--mute)}.ba .tag.r{right:14px}
+.ba:has(input:focus-visible){outline:2px solid var(--brick);outline-offset:3px}
+.cap{font-size:.85rem;color:var(--mute);margin-top:10px}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}}
+</style>
+<section class="hero" id="top">
+  <div class="w">
+    <div>
+      <h1>Saving Cincinnati's old houses for the next hundred years.</h1>
+      <p class="lead">Seven Hills Property Group takes on the distressed older homes others walk away from. We rebuild them down to the studs, built to last for the families who live there next.</p>
+      <div class="ctas">
+        <a class="btn solid" href="#work">See our projects</a>
+        <a class="btn" href="#agents">Work with us</a>
+      </div>
+    </div>
+    <div>
+      <div class="ba" id="ba">
+        <svg viewBox="0 0 600 480" aria-hidden="true">
+          <rect width="600" height="480" fill="#E6E8E6"/>
+          <path d="M0 420h600" stroke="#B9BDBA" stroke-width="2"/>
+          <g fill="none" stroke="#8D9397" stroke-width="2.5" stroke-linejoin="round">
+            <path d="M138 158 300 58l162 100" stroke-dasharray="40 6 18 9"/>
+            <path d="M226 106v-38h30v22"/>
+            <path d="M160 152v268h280V156"/>
+            <path d="M160 152h280" stroke-dasharray="70 14 30 10"/>
+            <g stroke-dasharray="4 7"><path d="M160 200h280M160 248h280M160 296h280M160 344h280"/></g>
+            <rect x="196" y="186" width="58" height="76"/><rect x="346" y="186" width="58" height="76"/>
+            <path d="M196 186l58 76M254 186l-58 76M346 186l58 76M404 186l-58 76"/>
+            <rect x="346" y="312" width="58" height="66"/><path d="M346 330h58M346 350h58"/>
+            <rect x="262" y="314" width="52" height="106"/>
+            <path d="M176 304l148 8 4 0" /><path d="M188 306v114M318 311v109"/>
+            <path d="M440 160l26 40"/>
+            <path d="M120 420c4-18 8-18 10 0M470 420c3-22 8-22 12 0M498 420c2-14 6-14 8 0" stroke="#7E8A6E"/>
+          </g>
+        </svg>
+        <svg class="after" viewBox="0 0 600 480" aria-hidden="true">
+          <rect width="600" height="480" fill="#CFE2EC"/>
+          <rect y="420" width="600" height="60" fill="#7FA36B"/>
+          <path d="M0 420h600" stroke="#1C1F22" stroke-width="2"/>
+          <path d="M138 158 300 58l162 100z" fill="#1C1F22"/>
+          <rect x="226" y="66" width="30" height="40" fill="#1C1F22"/>
+          <rect x="160" y="152" width="280" height="268" fill="#3F6175" stroke="#1C1F22" stroke-width="2.5"/>
+          <g stroke="#36556A" stroke-width="1.5"><path d="M161 176h278M161 200h278M161 224h278M161 272h278M161 296h278M161 320h278M161 368h278M161 392h278"/></g>
+          <g fill="#FBEAC2" stroke="#fff" stroke-width="3"><rect x="196" y="186" width="58" height="76"/><rect x="346" y="186" width="58" height="76"/><rect x="346" y="312" width="58" height="66"/></g>
+          <g stroke="#fff" stroke-width="2"><path d="M225 186v76M196 224h58M375 186v76M346 224h58M375 312v66"/></g>
+          <path d="M172 300h152" stroke="#fff" stroke-width="5"/>
+          <path d="M184 302v118M312 302v118" stroke="#fff" stroke-width="3"/>
+          <rect x="262" y="314" width="52" height="106" fill="#2F5A3E" stroke="#1C1F22" stroke-width="2.5"/>
+          <circle cx="303" cy="370" r="3" fill="#fff"/>
+          <g fill="#4E7A45"><circle cx="150" cy="412" r="16"/><circle cx="174" cy="414" r="12"/><circle cx="430" cy="412" r="16"/><circle cx="454" cy="414" r="12"/></g>
+        </svg>
+        <div class="bar"></div>
+        <span class="tag l">Before</span><span class="tag r">After</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+      </div>
+      <p class="cap">Drag to compare. Illustration; project photos coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.standard{background:var(--brick);color:#fff}.standard .lead{color:#D3E2D7}
+.standard h2{color:#fff}.std{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px;margin-top:56px}
+.std div{border-top:2px solid #fff;padding-top:20px}
+.std p{color:#D3E2D7}
+@media(max-width:860px){.std{grid-template-columns:1fr 1fr}}@media(max-width:560px){.std{grid-template-columns:1fr}}
+</style>
+<section class="standard" id="standard">
+  <div class="w">
+    <h2>What goes into every house</h2>
+    <p class="lead">We don't do cosmetic flips. If a house carries our name, everything behind the walls is new or checked.</p>
+    <div class="std">
+      <div><h3>Down to the studs</h3><p>We open the walls so we can see the whole house, then rebuild from the frame out.</p></div>
+      <div><h3>New systems</h3><p>Electrical, plumbing and HVAC replaced, plus roof and windows wherever the house needs them.</p></div>
+      <div><h3>Permitted and inspected</h3><p>Every project goes through the city, so buyers know exactly what they're getting.</p></div>
+      <div><h3>Layouts for how people live</h3><p>Open kitchens, real primary suites and bathrooms that fit modern life in a classic house.</p></div>
+      <div><h3>Finishes that last</h3><p>Materials chosen to hold up for years, not just to photograph well on listing day.</p></div>
+      <div><h3>Clear records</h3><p>Buyers and their agents get a straight account of what we did and who did it.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:48px}
+.ph{aspect-ratio:4/3;border-radius:6px;background:var(--sky);display:grid;place-items:center;color:var(--mute);font-size:.9rem;margin-bottom:20px}
+.st{display:inline-block;font-size:.85rem;font-weight:500;padding:3px 10px;border-radius:999px;border:1px solid var(--line);margin-bottom:10px}
+.st.live{border-color:var(--brick);color:var(--brick)}
+.job p{color:var(--mute)}
+.area{margin-top:72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;border-top:1px solid var(--line);padding-top:32px}
+@media(max-width:700px){.jobs,.area{grid-template-columns:1fr}}
+</style>
+<section id="work">
+  <div class="w">
+    <h2>Projects</h2>
+    <p class="lead">Older Norwood and Cincinnati homes, rebuilt and back on the market.</p>
+    <div class="jobs">
+      <article class="job">
+        <div class="ph">Photo coming soon</div>
+        <span class="st">Sold</span>
+        <h3>2503 Melrose Ave, Norwood</h3>
+        <p>A full renovation that turned a tired Norwood house into a finished single-family home.</p>
+      </article>
+      <article class="job">
+        <div class="ph">Photo coming soon</div>
+        <span class="st live">In progress</span>
+        <h3>2320 Washington Ave, Norwood</h3>
+        <p>A full gut now underway. Ask us about it if you have a buyer looking in Norwood.</p>
+      </article>
+    </div>
+    <div class="area">
+      <h3>Where we work</h3>
+      <p>Cincinnati and Northern Kentucky, including Norwood, Madisonville, Oakley, Pleasant Ridge, Westwood, Price Hill, Northside, Covington and Newport.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.agents{background:var(--blue);color:#fff}
+.agents .lead{color:#B7C8D3}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:56px}
+.two>div{border-top:1px solid #4A6578;padding-top:28px}
+.two ul{list-style:none;margin-top:16px}
+.two li{padding:10px 0;color:#D3DEE5;border-bottom:1px solid #34536A}
+.agents .btn{border-color:#fff;background:#fff;color:var(--blue);margin-top:28px}
+.agents .btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:32px}}
+</style>
+<section class="agents" id="agents">
+  <div class="w">
+    <h2>For real estate agents</h2>
+    <p class="lead">We work with agents on both ends of a project. We're easy to deal with, and we do what we say.</p>
+    <div class="two">
+      <div>
+        <h3>Have a house that needs everything?</h3>
+        <p style="color:#D3DEE5">Fire, water, foundation, an estate untouched for decades. Send it to us before you count it out.</p>
+        <ul>
+          <li>Clean, as-is offers with no repair requests</li>
+          <li>We walk properties quickly and give you a straight answer</li>
+          <li>We close on the terms we agree to</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Have buyers who want a finished home?</h3>
+        <p style="color:#D3DEE5">Our houses show well and hold up to inspection, which makes your job easier.</p>
+        <ul>
+          <li>Hear about our homes before they list</li>
+          <li>Scope of work and permits available on request</li>
+          <li>Questions answered directly by the people who built it</li>
+        </ul>
+      </div>
+    </div>
+    <a class="btn" href="#contact">Send us a deal</a>
+  </div>
+</section>
+
+<style>
+.contact .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px)}
+.owners{margin-top:32px;padding:20px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-size:.92rem;font-weight:500}
+input,select,textarea{font:400 16px var(--f);padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%;min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:none}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.note{font-size:.9rem;color:var(--mute)}
+@media(max-width:760px){.contact .w,.row{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contact">
+  <div class="w">
+    <div>
+      <h2>Let's talk</h2>
+      <p class="lead">Whether it's a deal, a buyer or a question about one of our homes, we'll get back to you.</p>
+      <p style="margin-top:20px">Email <a href="mailto:andrew@sevenhillspg.com">andrew@sevenhillspg.com</a></p>
+      <p class="owners">Own a house that needs a full renovation? We buy those too. Tell us about it with the form.</p>
+    </div>
+    <form id="lead">
+      <div class="row">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Email or phone<input name="reach" required></label>
+      </div>
+      <label>I'm a
+        <select name="who"><option>Real estate agent</option><option>Home buyer</option><option>Homeowner</option><option>Other</option></select>
+      </label>
+      <label>Property address (optional)<input name="address" autocomplete="street-address"></label>
+      <label>Message<textarea name="notes"></textarea></label>
+      <button class="btn solid" type="submit" style="justify-self:start">Send message</button>
+      <p class="note" id="lead-note" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:.88rem;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+</style>
+<footer>
+  <div class="w">
+    <p>© <span id="yr">2026</span> Seven Hills Property Group LLC, Cincinnati, Ohio</p>
+    <p>A member of Seven Hills Property Group LLC is a licensed real estate agent in Ohio with Plum Tree Realty.</p>
+  </div>
+</footer>
+
+<script>
+{
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>8),{passive:true});
+  const ba=document.getElementById('ba'),r=ba.querySelector('input');
+  const set=v=>ba.style.setProperty('--x',v+'%');
+  r.addEventListener('input',()=>set(r.value));
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    let t0=null;const step=t=>{t0??=t;const p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3),v=85-35*e;set(v);r.value=v;if(p<1)requestAnimationFrame(step)};
+    setTimeout(()=>requestAnimationFrame(step),400);
+  }
+  document.getElementById('lead').addEventListener('submit',e=>{
+    e.preventDefault();const f=new FormData(e.target);
+    const body=`Name: ${f.get('name')}\nContact: ${f.get('reach')}\nI'm a: ${f.get('who')}\nAddress: ${f.get('address')}\n\n${f.get('notes')}`;
+    location.href=`mailto:andrew@sevenhillspg.com?subject=${encodeURIComponent('Website: '+f.get('who')+' - '+f.get('name'))}&body=${encodeURIComponent(body)}`;
+    document.getElementById('lead-note').textContent='Your email app should open with your message filled in. Press send there to reach us at andrew@sevenhillspg.com.';
+  });
+}
+</script>
+</body>
+</html>
